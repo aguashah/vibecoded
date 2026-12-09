@@ -11,7 +11,7 @@ Code I wrote myself is tagged [`handwritten`](https://github.com/SlicingReaper?t
 
 ## 🖥️ Retro-terminal desktop widgets for macOS
 
-Fourteen small projects for [Übersicht](https://tracesof.net/uebersicht/), each in its own repo with its own README and one-click installer. They share one look (navy panel, cyan glow, monospace, corner brackets), one theme engine and one show/hide hotkey, so together they make a desktop dashboard.
+Fifteen small projects for [Übersicht](https://tracesof.net/uebersicht/), each in its own repo with its own README and one-click installer. They share one look (navy panel, cyan glow, monospace, corner brackets), one theme engine and one show/hide hotkey, so together they make a desktop dashboard.
 
 | | Project | What it does | Built with |
 |:-:|:--|:--|:--|
@@ -29,11 +29,12 @@ Fourteen small projects for [Übersicht](https://tracesof.net/uebersicht/), each
 | ◍ | [**GLOBE//GUESS**](https://github.com/SlicingReaper/globe-widget) | Daily mystery-country game on a spinning globe; guesses glow hotter the closer they are | JSX · canvas |
 | ◍ | [**ATLAS//QUIZ**](https://github.com/SlicingReaper/atlas-quiz-widget) | Sporcle-style map quiz: 197 countries, each continent, 50 US states; names light up green | JSX |
 | W | [**WORDLE//**](https://github.com/SlicingReaper/wordle-widget) | Wordle in EN · FR · ES · DE: daily word per language, a new word any time, streaks | JSX |
+| ⏸️ | [**NET//PAUSE**](https://github.com/SlicingReaper/net-pause-widget) | One click freezes background downloads and uploads (yt-dlp, bots, launchd jobs) for lag-free gaming; one click resumes them mid-transfer | JSX · Python |
 | 🎛️ | [**WIDGET//CTL**](https://github.com/SlicingReaper/widgetctl) | Menu-bar app: drag widgets on a grid, 16 colour schemes × 8 styles, `⌃⌥⌘W` hides them all | Swift · HTML |
 
 ### Install everything
 
-Download this repo and double-click **`install-all.command`**. It fetches the fifteen repos and runs each one's installer. Want just one? Open its repo and use its own `install.command`.
+Download this repo and double-click **`install-all.command`**. It fetches the sixteen repos and runs each one's installer. Want just one? Open its repo and use its own `install.command`.
 
 ```
   ┌──────────┐ ┌──────────┐ ┌──────────┐ ┌──────────┐
