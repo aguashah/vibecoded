@@ -2,6 +2,8 @@
 
 # 🤖 vibecoded
 
+**▶ [Try all the widgets live in your browser](https://slicingreaper.github.io/widgets/)**: the real widget code, no install.
+
 **My AI-built projects.** I design, direct, test and use them every day; [Claude](https://claude.ai) writes most of the code.
 Code I wrote myself is tagged [`handwritten`](https://github.com/SlicingReaper?tab=repositories&q=topic%3Ahandwritten).
 
