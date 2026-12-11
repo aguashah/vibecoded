@@ -2,10 +2,10 @@
 
 # 🤖 vibecoded
 
-**▶ [Try all the widgets live in your browser](https://slicingreaper.github.io/widgets/)**: the real widget code, no install.
+**▶ [Try all the widgets live in your browser](https://aguashah.github.io/widgets/)**: the real widget code, no install.
 
 **My AI-built projects.** I design, direct, test and use them every day; [Claude](https://claude.ai) writes most of the code.
-Code I wrote myself is tagged [`handwritten`](https://github.com/SlicingReaper?tab=repositories&q=topic%3Ahandwritten).
+Code I wrote myself is tagged [`handwritten`](https://github.com/aguashah?tab=repositories&q=topic%3Ahandwritten).
 
 </div>
 
@@ -17,22 +17,22 @@ Fifteen small projects for [Übersicht](https://tracesof.net/uebersicht/), each 
 
 | | Project | What it does | Built with |
 |:-:|:--|:--|:--|
-| 💰 | [**WALLET//Ð**](https://github.com/SlicingReaper/points-wallet-widget) | Points wallet: earn for good habits, spend on rewards, lock savings in a vault, keep a streak | JSX · Python |
-| 🔥 | [**75//HARD**](https://github.com/SlicingReaper/75-hard-widget) | 75 Hard tracker: today's 7 tasks, day counter, automatic fail on a missed day | JSX · Python |
-| ⏱️ | [**STUDY//TERM**](https://github.com/SlicingReaper/study-timer-widget) | Study stopwatch: a one-line note per session, a stats page, pays points into the wallet | JSX · Python |
-| ✎ | [**NOTE//PAD**](https://github.com/SlicingReaper/notepad-widget) | Checklist notes with `t/` and `d/` deadline countdowns, auto-expiry and a restorable bin | JSX · Python |
-| “ | [**QUOTE//DAY**](https://github.com/SlicingReaper/quote-of-the-day-widget) | A new quote every midnight from 300; likes and dislikes tune the draw | JSX · Python |
-| ▦ | [**TETRIS//GRID**](https://github.com/SlicingReaper/tetris-widget) | Tetris: 7-bag, hold, ghost piece, levels, best score | JSX |
-| ◉ | [**PONG//SOLO**](https://github.com/SlicingReaper/pong-widget) | Single-player Pong that speeds up 7 % every hit | JSX |
-| ◎ | [**PONG//DUO**](https://github.com/SlicingReaper/pong-duo-widget) | Two-player Pong, three widgets wide: W/S vs ↑/↓, first to 7 | JSX |
-| ⊞ | [**2048//TILE**](https://github.com/SlicingReaper/2048-widget) | 2048 with undo, keyboard or drag, saved across reboots | JSX |
-| ⌂ | [**OUTPOST//**](https://github.com/SlicingReaper/outpost-colony-widget) | Colony-trading game: claim land, outfit robots, trade against 3 AI rivals over 12 months | JSX |
-| ☠ | [**DOOM//TERM**](https://github.com/SlicingReaper/doom-widget) | DOOM shareware Episode 1 in a 2-column widget: doomgeneric compiled to WebAssembly, savegames kept | JSX · C → WASM |
-| ◍ | [**GLOBE//GUESS**](https://github.com/SlicingReaper/globe-widget) | Daily mystery-country game on a spinning globe; guesses glow hotter the closer they are | JSX · canvas |
-| ◍ | [**ATLAS//QUIZ**](https://github.com/SlicingReaper/atlas-quiz-widget) | Sporcle-style map quiz: 197 countries, each continent, 50 US states; names light up green | JSX |
-| W | [**WORDLE//**](https://github.com/SlicingReaper/wordle-widget) | Wordle in EN · FR · ES · DE: daily word per language, a new word any time, streaks | JSX |
-| ⏸️ | [**NET//PAUSE**](https://github.com/SlicingReaper/net-pause-widget) | One click freezes background downloads and uploads (yt-dlp, bots, launchd jobs) for lag-free gaming; one click resumes them mid-transfer | JSX · Python |
-| 🎛️ | [**WIDGET//CTL**](https://github.com/SlicingReaper/widgetctl) | Menu-bar app: drag widgets on a grid, 16 colour schemes × 8 styles, `⌃⌥⌘W` hides them all | Swift · HTML |
+| 💰 | [**WALLET//Ð**](https://github.com/aguashah/points-wallet-widget) | Points wallet: earn for good habits, spend on rewards, lock savings in a vault, keep a streak | JSX · Python |
+| 🔥 | [**75//HARD**](https://github.com/aguashah/75-hard-widget) | 75 Hard tracker: today's 7 tasks, day counter, automatic fail on a missed day | JSX · Python |
+| ⏱️ | [**STUDY//TERM**](https://github.com/aguashah/study-timer-widget) | Study stopwatch: a one-line note per session, a stats page, pays points into the wallet | JSX · Python |
+| ✎ | [**NOTE//PAD**](https://github.com/aguashah/notepad-widget) | Checklist notes with `t/` and `d/` deadline countdowns, auto-expiry and a restorable bin | JSX · Python |
+| “ | [**QUOTE//DAY**](https://github.com/aguashah/quote-of-the-day-widget) | A new quote every midnight from 300; likes and dislikes tune the draw | JSX · Python |
+| ▦ | [**TETRIS//GRID**](https://github.com/aguashah/tetris-widget) | Tetris: 7-bag, hold, ghost piece, levels, best score | JSX |
+| ◉ | [**PONG//SOLO**](https://github.com/aguashah/pong-widget) | Single-player Pong that speeds up 7 % every hit | JSX |
+| ◎ | [**PONG//DUO**](https://github.com/aguashah/pong-duo-widget) | Two-player Pong, three widgets wide: W/S vs ↑/↓, first to 7 | JSX |
+| ⊞ | [**2048//TILE**](https://github.com/aguashah/2048-widget) | 2048 with undo, keyboard or drag, saved across reboots | JSX |
+| ⌂ | [**OUTPOST//**](https://github.com/aguashah/outpost-colony-widget) | Colony-trading game: claim land, outfit robots, trade against 3 AI rivals over 12 months | JSX |
+| ☠ | [**DOOM//TERM**](https://github.com/aguashah/doom-widget) | DOOM shareware Episode 1 in a 2-column widget: doomgeneric compiled to WebAssembly, savegames kept | JSX · C → WASM |
+| ◍ | [**GLOBE//GUESS**](https://github.com/aguashah/globe-widget) | Daily mystery-country game on a spinning globe; guesses glow hotter the closer they are | JSX · canvas |
+| ◍ | [**ATLAS//QUIZ**](https://github.com/aguashah/atlas-quiz-widget) | Sporcle-style map quiz: 197 countries, each continent, 50 US states; names light up green | JSX |
+| W | [**WORDLE//**](https://github.com/aguashah/wordle-widget) | Wordle in EN · FR · ES · DE: daily word per language, a new word any time, streaks | JSX |
+| ⏸️ | [**NET//PAUSE**](https://github.com/aguashah/net-pause-widget) | One click freezes background downloads and uploads (yt-dlp, bots, launchd jobs) for lag-free gaming; one click resumes them mid-transfer | JSX · Python |
+| 🎛️ | [**WIDGET//CTL**](https://github.com/aguashah/widgetctl) | Menu-bar app: drag widgets on a grid, 16 colour schemes × 8 styles, `⌃⌥⌘W` hides them all | Swift · HTML |
 
 ### Install everything
 
@@ -62,14 +62,14 @@ Download this repo and double-click **`install-all.command`**. It fetches the si
 
 ## 📱 iPhone apps
 
-Native Swift apps. Not part of `install-all.command`: open the repo in Xcode and follow its install guide. Trenza is a commercial app with a [product page](https://slicingreaper.github.io/trenza/); its source is private.
+Native Swift apps. Not part of `install-all.command`: open the repo in Xcode and follow its install guide. Trenza is a commercial app with a [product page](https://aguashah.github.io/trenza/); its source is private.
 
 | | Project | What it does | Built with |
 |:-:|:--|:--|:--|
-| 🎤 | [**Voice Finder**](https://github.com/SlicingReaper/voice-finder) | Finds your vocal range, comfortable zone and voice type, then trains it with game-like lessons and suggests songs in your key | Swift · SwiftUI · vDSP |
-| 🌊 | [**Deep**](https://github.com/SlicingReaper/deep) | Trains your breath hold with game-like lessons: calm breathing, CO₂ and O₂ tables, water safety, a practice deck, lo-fi music, ranks from Land Lubber to Beaked Whale | Swift · SwiftUI · AVAudioEngine |
-| 🥁 | [**Riddim**](https://github.com/SlicingReaper/riddim) | Teaches you to keep rhythm: tap along to 41 grooves from 20 countries (clave, cumbia, teentaal, maqsum, taiko, flamenco…), then keep the beat when the music drops out. Millisecond timing, calibration, metronome & gap trainer | Swift · SwiftUI · AVAudioEngine |
-| 💇 | [**Trenza**](https://slicingreaper.github.io/trenza/) | Teaches you to braid, step by step: tap-the-strand drills with over/under and adding hair, 21 styles from three-strand to Fulani and halo braids, cornrow scalp maps, curl types 1A–4C and hair care guides | Swift · SwiftUI · Canvas |
+| 🎤 | [**Voice Finder**](https://github.com/aguashah/voice-finder) | Finds your vocal range, comfortable zone and voice type, then trains it with game-like lessons and suggests songs in your key | Swift · SwiftUI · vDSP |
+| 🌊 | [**Deep**](https://github.com/aguashah/deep) | Trains your breath hold with game-like lessons: calm breathing, CO₂ and O₂ tables, water safety, a practice deck, lo-fi music, ranks from Land Lubber to Beaked Whale | Swift · SwiftUI · AVAudioEngine |
+| 🥁 | [**Riddim**](https://github.com/aguashah/riddim) | Teaches you to keep rhythm: tap along to 41 grooves from 20 countries (clave, cumbia, teentaal, maqsum, taiko, flamenco…), then keep the beat when the music drops out. Millisecond timing, calibration, metronome & gap trainer | Swift · SwiftUI · AVAudioEngine |
+| 💇 | [**Trenza**](https://aguashah.github.io/trenza/) | Teaches you to braid, step by step: tap-the-strand drills with over/under and adding hair, 21 styles from three-strand to Fulani and halo braids, cornrow scalp maps, curl types 1A–4C and hair care guides | Swift · SwiftUI · Canvas |
 
 ---
 
