@@ -60,14 +60,14 @@ Download this repo and double-click **`install-all.command`**. It fetches the si
 
 ## 📱 iPhone apps
 
-Native Swift apps. Not part of `install-all.command`: open the repo in Xcode and follow its install guide.
+Native Swift apps. Not part of `install-all.command`: open the repo in Xcode and follow its install guide. Trenza is a commercial app with a [product page](https://slicingreaper.github.io/trenza/); its source is private.
 
 | | Project | What it does | Built with |
 |:-:|:--|:--|:--|
 | 🎤 | [**Voice Finder**](https://github.com/SlicingReaper/voice-finder) | Finds your vocal range, comfortable zone and voice type, then trains it with game-like lessons and suggests songs in your key | Swift · SwiftUI · vDSP |
 | 🌊 | [**Deep**](https://github.com/SlicingReaper/deep) | Trains your breath hold with game-like lessons: calm breathing, CO₂ and O₂ tables, water safety, a practice deck, lo-fi music, ranks from Land Lubber to Beaked Whale | Swift · SwiftUI · AVAudioEngine |
 | 🥁 | [**Riddim**](https://github.com/SlicingReaper/riddim) | Teaches you to keep rhythm: tap along to 41 grooves from 20 countries (clave, cumbia, teentaal, maqsum, taiko, flamenco…), then keep the beat when the music drops out. Millisecond timing, calibration, metronome & gap trainer | Swift · SwiftUI · AVAudioEngine |
-| 💇 | [**Trenza**](https://github.com/SlicingReaper/trenza) | Teaches you to braid, step by step: tap-the-strand drills with over/under and adding hair, 21 styles from three-strand to Fulani and halo braids, cornrow scalp maps, curl types 1A–4C and hair care guides | Swift · SwiftUI · Canvas |
+| 💇 | [**Trenza**](https://slicingreaper.github.io/trenza/) | Teaches you to braid, step by step: tap-the-strand drills with over/under and adding hair, 21 styles from three-strand to Fulani and halo braids, cornrow scalp maps, curl types 1A–4C and hair care guides | Swift · SwiftUI · Canvas |
 
 ---
 
